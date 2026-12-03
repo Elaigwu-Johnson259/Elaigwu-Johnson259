@@ -1,78 +1,178 @@
-# Hi, I'm Johnson Elaigwu Peter
+<div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Johnson Elaigwu Peter, Aspiring AI Engineer and Python Developer" />
+</div>
 
-**Aspiring AI Engineer** in Nigeria, learning Python and software development by building small applications that actually work.
+<br />
 
-I'm a final-year student at the National Teachers' Institute, Kaduna (English Language / Social Studies, NCE, expected December 2026). I'm not an experienced engineer yet, and this profile is an honest record of where I am: a beginner with real, working projects and a clear direction.
+<div align="center">
 
----
+![Open to AI Engineering Internships](https://img.shields.io/badge/OPEN%20TO%20AI%20ENGINEERING%20INTERNSHIPS-0A1428?style=for-the-badge&logo=target&logoColor=22D3EE)
+![Based in Nigeria](https://img.shields.io/badge/NIGERIA-0A1428?style=for-the-badge&logo=googlemaps&logoColor=22D3EE)
+![Beginner, learning in public](https://img.shields.io/badge/LEARNING%20IN%20PUBLIC-0A1428?style=for-the-badge&logo=bookstack&logoColor=22D3EE)
 
-## What I'm learning now
+</div>
 
-- **Python programming** — foundations first, then modules, tests and error handling
-- **AI API integration** — OpenRouter and Google Gemini APIs, including function/tool calling
-- **REST APIs** — how they are structured, consumed and built
-- **Backend development fundamentals** — routing, validation, persistence, configuration
-- **Database fundamentals** — SQL and PostgreSQL
-- **Software development practice** — Git branches, pull requests, READMEs, environment variables, deployment
+I am Johnson Elaigwu Peter, a final-year NCE student at the National Teachers' Institute, Kaduna, and a beginner-level Python learner working towards AI engineering. I learn by building small applications that actually run: a campus access-card system with an AI assistant, a text-adventure game with unit tests, a PDF question-answering chatbot, and a school results platform.
 
-## Technologies I've used
+I am not an experienced engineer yet. Everything on this profile is described as it actually is, and anything I cannot show, I do not claim.
 
-I've split these by how well I know them, because the difference matters.
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
-**Foundational** — I can read, modify, debug and extend code that uses these, and I'm still getting better at them:
+## About Me
 
-`Python` · `Git` · `GitHub` · `REST APIs` · `SQL` · `PostgreSQL (basics)` · `Environment variables and .env configuration`
+I am interested in **AI engineering**: taking an AI service, wrapping it in a real application, and making it useful to someone. That interest started with a simple question, how do you let a language model answer questions about data that already exists in your own program, and it turned into the work you can see here.
 
-**Practical exposure** — used in a real project, with AI assistance on the harder parts:
+My direction is Python development and AI integration: REST APIs, backend fundamentals, and databases, learned in that order, one project at a time.
 
-`FastAPI` · `Flask` · `OpenRouter API` · `Google Gemini API` · `React` · `Vite` · `Node.js` · `Express.js` · `Render (deployment)`
+- **Education:** Nigeria Certificate in Education (NCE), English Language / Social Studies, National Teachers' Institute, Kaduna. Final year, expected December 2026.
+- **Where I am:** I can read, modify, debug and extend existing Python code. I still need assistance with some development tasks, and I am honest about which parts.
+- **How I learn:** hands-on projects, practical assignments from a coding mentorship (including paired work), and reading code until I can explain what each function does and why it exists.
+- **Tools I use:** AI assistants such as Claude and Superagent, for understanding errors, exploring approaches and reviewing code. I record where that help was used instead of presenting it as unaided work.
+- **Goal:** an internship where I can contribute to real AI engineering work, learn from engineers, and grow quickly.
 
-**Not yet learning:** HTML, CSS, JavaScript and Django. I'd rather leave them off this list than pretend.
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
-I don't claim any of this as advanced. Ask me about any item and I'll tell you exactly what I've done with it.
+## Technology and Skills
 
----
+I split these by how well I know them, because the difference matters.
 
-## Featured projects
+**Foundational.** I can read, modify, debug and extend code that uses these, and I am still improving at them.
 
-### ELIXS — School Management and Results Processing Platform
+![Python](https://img.shields.io/badge/Python-0A1428?style=for-the-badge&logo=python&logoColor=22D3EE)
+![Git](https://img.shields.io/badge/Git-0A1428?style=for-the-badge&logo=git&logoColor=22D3EE)
+![GitHub](https://img.shields.io/badge/GitHub-0A1428?style=for-the-badge&logo=github&logoColor=22D3EE)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0A1428?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-0A1428?style=for-the-badge)
+![PostgreSQL basics](https://img.shields.io/badge/PostgreSQL%20basics-0A1428?style=for-the-badge&logo=postgresql&logoColor=22D3EE)
+![Environment variables](https://img.shields.io/badge/.env%20configuration-0A1428?style=for-the-badge&logo=dotenv&logoColor=22D3EE)
 
-A multi-school web application for Nigerian secondary schools: student records, continuous assessment and exam scores, report cards with public verification codes, class promotion, staff roles and audit logging. Built with React and Vite on the front end, an Express API and PostgreSQL, deployed on Render.
+**Practical exposure.** Used in a working project, with AI assistance on the harder parts.
 
-It is in active development, not finished. I configured the repository, the Render deployment and the PostgreSQL database, tested the application, tracked down bugs and wrote and modified application code. The repository is currently private; I'm happy to grant access on request.
+![OpenRouter](https://img.shields.io/badge/OpenRouter%20API-0A1428?style=for-the-badge&logo=openrouter&logoColor=22D3EE)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini%20API-0A1428?style=for-the-badge&logo=googlegemini&logoColor=22D3EE)
+![React](https://img.shields.io/badge/React-0A1428?style=for-the-badge&logo=react&logoColor=22D3EE)
+![Vite](https://img.shields.io/badge/Vite-0A1428?style=for-the-badge&logo=vite&logoColor=22D3EE)
+![Node.js](https://img.shields.io/badge/Node.js-0A1428?style=for-the-badge&logo=nodedotjs&logoColor=22D3EE)
+![Express](https://img.shields.io/badge/Express.js-0A1428?style=for-the-badge&logo=express&logoColor=22D3EE)
+![Render](https://img.shields.io/badge/Render%20deployment-0A1428?style=for-the-badge&logo=render&logoColor=22D3EE)
 
-### CampusAccessCard
+**FastAPI and Flask.** I have used both in practice work with AI assistance, but neither appears in a public repository yet, so I list them here rather than as demonstrated skills.
 
-A Python command-line application for creating, validating, approving, issuing and tracking campus access-card requests, with an AI assistant built on the **OpenRouter API**.
+**Not yet learning:** HTML, CSS, JavaScript and Django. I would rather leave them off this list than pretend.
 
-The assistant answers questions about the real stored records through three read-only function tools (look up a request, list requests by status, calculate request statistics). It cannot modify data, and it is instructed never to invent request IDs or figures. The project includes 27 unit tests covering validation, storage, workflow rules and the CLI.
+I do not claim any of this as advanced. Ask me about any item and I will tell you exactly what I have done with it.
 
-[github.com/Elaigwu-Johnson259/CampusAccessCard](https://github.com/Elaigwu-Johnson259/CampusAccessCard)
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
-### CampusFlow
+## Featured Projects
 
-A standard-library Python command-line helpdesk for recording, prioritising, assigning and tracking campus technical-support tickets. Priority is calculated deterministically from urgency and the number of affected users, and tickets move through explicit status transitions with a live dashboard and reports.
+<div align="center">
+  <a href="https://github.com/Elaigwu-Johnson259/CampusAccessCard">
+    <img src="assets/project-campusaccesscard.svg" width="100%" alt="CampusAccessCard project card" />
+  </a>
+</div>
 
-Built as a **two-person assignment** with Victoria Ada Abah, who owns the repository. I worked on ticket creation, input validation, automatic priority calculation, ticket ID generation and the related tests.
+![Python](https://img.shields.io/badge/Python-0A1428?style=flat-square&logo=python&logoColor=22D3EE)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-0A1428?style=flat-square&logo=openrouter&logoColor=22D3EE)
+![Function calling](https://img.shields.io/badge/Function%20calling-0A1428?style=flat-square)
+![27 unit tests](https://img.shields.io/badge/27%20unit%20tests-0A1428?style=flat-square)
 
-[github.com/victoriaabah120-cloud/campusflow-Zenith](https://github.com/victoriaabah120-cloud/campusflow-Zenith)
+A Python command-line application for creating, validating, approving, issuing and tracking campus access-card requests, with an **AI assistant built on the OpenRouter API**.
 
----
+The assistant answers questions about the records the application actually holds, using three read-only function tools: look up a request by ID, list requests by status, and calculate request statistics. It cannot change data, and it is instructed never to invent request IDs or figures. Requests follow an enforced lifecycle, `requested → approved → issued → returned`, and invalid input is rejected before it is stored.
 
-## How I'm developing my skills
+**Built collaboratively** with Victoria Ada Abah as a two-person assignment. 27 unit tests cover validation, storage, workflow rules and the CLI.
 
-I learn by building. My progress comes from three places:
+**[View the repository →](https://github.com/Elaigwu-Johnson259/CampusAccessCard)**
 
-1. **Hands-on projects** — each one starts from a real problem I can describe, and grows feature by feature.
-2. **Practical assignments from my coding mentorship** — structured tasks with a partner, reviewed against requirements.
-3. **Reading and explaining code** — I don't count a feature as mine until I can explain what each function does and why it exists.
+<br />
 
-I use AI assistants such as Claude and Superagent as development tools: to understand errors, explore approaches, review code and write documentation. I record where that help was used, and I'm upfront that I still need assistance with some development tasks.
+<div align="center">
+  <a href="https://github.com/Elaigwu-Johnson259/Mystry-Island">
+    <img src="assets/project-mystry-island.svg" width="100%" alt="Mystry-Island project card" />
+  </a>
+</div>
 
-## What I'm working towards
+![Python](https://img.shields.io/badge/Python-0A1428?style=flat-square&logo=python&logoColor=22D3EE)
+![Standard library](https://img.shields.io/badge/Standard%20library%20only-0A1428?style=flat-square)
+![17 unit tests](https://img.shields.io/badge/17%20unit%20tests-0A1428?style=flat-square)
 
-A career in **AI engineering**: Python development, integrating AI services into useful applications, and eventually building AI-powered tools that solve everyday problems in education and administration. I'm looking for an internship where I can contribute to real work, learn from engineers, and grow quickly.
+A text-adventure game: five connected locations, two items, and **five units of energy** to cross an unsafe bridge, collect a lantern and light the lighthouse beacon. Every successful move costs one energy, so the game is a planning problem rather than a walk.
 
----
+The rules live in one module as plain functions that take a player dictionary and return a result, which keeps them testable without simulating a terminal. 17 unit tests cover the starting state, energy cost, invalid moves, both gated actions, the winning path and the losing path.
 
-*Every project here is described as it actually is. No certifications, statistics or experience are claimed that I can't show.*
+**[View the repository →](https://github.com/Elaigwu-Johnson259/Mystry-Island)**
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/victoriaabah120-cloud/campusflow-Zenith">
+    <img src="assets/project-campusflow.svg" width="100%" alt="CampusFlow project card" />
+  </a>
+</div>
+
+![Python](https://img.shields.io/badge/Python-0A1428?style=flat-square&logo=python&logoColor=22D3EE)
+![Command line](https://img.shields.io/badge/Command%20line-0A1428?style=flat-square)
+![JSON storage](https://img.shields.io/badge/JSON%20storage-0A1428?style=flat-square)
+
+A standard-library Python helpdesk for recording, prioritising, assigning and tracking campus technical-support tickets. Priority is calculated deterministically from urgency and the number of affected users, and tickets move through explicit status transitions with a live dashboard and reports.
+
+**This was a two-person assignment and the repository belongs to my partner, Victoria Ada Abah**, not to me. My work covered ticket creation, input validation, automatic priority calculation, ticket ID generation and the related tests.
+
+**[View the repository →](https://github.com/victoriaabah120-cloud/campusflow-Zenith)**
+
+<br />
+
+### Private work
+
+**ELIXS, a school management and results processing platform.** A multi-school web application built with React and Vite, an Express API and PostgreSQL, deployed on Render: student records, assessment and exam scores, report cards with public verification codes, class promotion, staff roles and audit logging. It is in active development and the repository is **private**, so there is no public link. I can grant access on request. I configured the repository, the Render deployment and the PostgreSQL database, tested the application, tracked down bugs and wrote and modified application code.
+
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
+
+## Currently Learning
+
+- **Python programming.** Foundations first: modules, error handling, and writing tests before trusting code.
+- **AI integration.** Calling LLM APIs, tool and function calling, and keeping the model honest about the data it is given.
+- **APIs.** REST structure, request and response handling, and validation at the boundary.
+- **Backend development.** Routing, persistence, configuration and deployment.
+
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
+
+## GitHub Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Elaigwu-Johnson259&hide_border=true&background=0A1428&stroke=1B3A5C&ring=22D3EE&fire=3B82F6&currStreakLabel=22D3EE&sideLabels=C7D2E0&dates=7C8CA1&sideNums=F2F7FD&currStreakNum=F2F7FD" alt="GitHub contribution streak for Elaigwu-Johnson259" />
+</div>
+
+<div align="center">
+  <sub>I created this account in September 2026. The numbers above are live, not a claim.</sub>
+</div>
+
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
+
+## Contact
+
+I am looking for an AI engineering internship where I can contribute to real work and keep learning quickly. If you would like to talk, email is the fastest way to reach me.
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/johnpet259%40gmail.com-0A1428?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:johnpet259@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Elaigwu--Johnson259-0A1428?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/Elaigwu-Johnson259)
+
+</div>
+
+<div align="center">
+  <sub>Every project here is described as it actually is. No certifications, statistics or experience are claimed that I cannot show.</sub>
+</div>
